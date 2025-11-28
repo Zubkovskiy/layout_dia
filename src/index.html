@@ -1,13 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
+
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <title>Dia</title>
     <link rel="stylesheet" href="./styles/main.scss">
   </head>
+
   <body>
-    <h1>Dia</h1>
-    <script type="text/javascript" src="scripts/main.js"></script>
+    <section class="hero">
+      <div class="container">
+        <header class="hero__header">
+          <img src="./images/logo/dia-logo.svg" alt="logo">
+
+          <nav>
+            <ul class="hero__items">
+              <li class="hero__link">
+                <a href="#">About us</a>
+              </li>
+              <li class="hero__link">
+                <a href="#">Services</a>
+              </li>
+              <li class="hero__link">
+                <a href="#">Work</a>
+              </li>
+              <li class="hero__link">
+                <a href="#">Contact Us</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="action">Hire us</div>
+        </header>
+
+        <div class="hero__main">
+          <div class="hero__left">
+            <h1 class="hero__title">Strategic Agency</h1>
+            <h2 class="hero__subtitle">We believe in the power of bold ideas that can solve business challenges.</h2>
+            <div class="hero__button">Learn more</div>
+          </div>
+
+          <div class="hero__slider slider">
+            <div class="swiper heroSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div>
+                    <img
+                      class="slider__img"
+                      src="./images/slider/slide-img-1.jpg"
+                      alt="slider">
+                    </img>
+
+                    <div class="slider__text">
+                      <div class="slider__title">INtro</div>
+                      <div class="slider__description">By the same illusion which lifts the horizon.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div>
+                    <img
+                      class="slider__img"
+                      src="./images/slider/slide-img-2.jpg"
+                      alt="slider">
+                    </img>
+
+                    <div class="slider__text">
+                      <div class="slider__title">INtro</div>
+                      <div class="slider__description">By the same illusion which lifts the horizon.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div>
+                    <img
+                      class="slider__img"
+                      src="./images/slider/slide-img-3.jpg"
+                      alt="slider">
+                    </img>
+
+                    <div class="slider__text">
+                      <div class="slider__title">INtro</div>
+                      <div class="slider__description">By the same illusion which lifts the horizon.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div>
+                    <img
+                      class="slider__img"
+                      src="./images/slider/slide-img-4.jpg"
+                      alt="slider">
+                    </img>
+
+                    <div class="slider__text">
+                      <div class="slider__title">INtro</div>
+                      <div class="slider__description">By the same illusion which lifts the horizon.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slider__arrows">
+                <div class="slider__prev">
+                  <svg
+                    width="6"
+                    height="9"
+                    viewBox="0 0 6 9"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5.5575 1.0575L4.5 0L0 4.5L4.5 9L5.5575 7.9425L2.1225 4.5L5.5575 1.0575Z" fill="#253757" />
+                  </svg>
+                </div>
+
+                <div class="slider__next">
+                  <svg
+                    width="6"
+                    height="9"
+                    viewBox="0 0 6 9"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.00109386 1.0575L1.05859 0L5.55859 4.5L1.05859 9L0.00109386 7.9425L3.43609 4.5L0.00109386 1.0575Z" fill="#253757" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".heroSwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      navigation: {
+        nextEl: ".slider__next",
+        prevEl: ".slider__prev",
+      },
+    });
+  </script>
+
+  <script type="text/javascript" src="scripts/main.js"></script>
+
 </html>
