@@ -25,3 +25,20 @@ a {
   margin: 0 auto;
   padding: 0 15px;
 }
+
+.class {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.23em;
+  text-transform: uppercase;
+  color: $text-class;
+}
+
+.title {
+  margin-top: 16px;
+
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 130%;
+  color: $text-accent;
+}

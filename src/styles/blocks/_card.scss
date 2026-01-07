@@ -1,0 +1,55 @@
+@import "../utils/vars";
+
+.card {
+  padding: 32px;
+
+  &__number-wraper {
+    display: inline-block;
+    background: #2060f61A;
+    padding: 2px 12px;
+    border-radius: 23px;
+  }
+
+  &__number {
+    z-index: 1000;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #2060f6;
+  }
+
+  &__items {
+    margin-top: 24px;
+  }
+
+  &__item {
+    max-width: 164px;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 150%;
+    color: $text;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    margin-top: 32px;
+    gap: 16px;
+    cursor: pointer;
+    transition: scale 0.3s ease;
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+
+  &__action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background-color: #2060f6;
+    border-radius: 50%;
+  }
+}

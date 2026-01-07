@@ -1,0 +1,68 @@
+@import "../utils/vars";
+@import "../utils/global";
+
+.services {
+  padding-top: 148px;
+
+  background-color: $c-gray;
+
+  &__wraper {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__left {
+    margin-top: 102px;
+    max-width: 330px;
+  }
+
+  &__class {
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.23em;
+    text-transform: uppercase;
+    color: #c0cdd7;
+  }
+
+  &__title {
+    margin-top: 16px;
+
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 130%;
+    color: $text-accent;
+  }
+
+  &__subtitle {
+    margin-top: 24px;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: $text;
+  }
+
+  &__cards {
+    display: flex;
+    gap: 30px;
+
+    &-left,
+    &-right {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    &-left {
+      margin-top: 132px;
+    }
+  }
+
+  &__card {
+    width: 264px;
+    height: 264px;
+    border-radius: 16px;
+    box-shadow: 0 9px 18px 0 rgba(37, 41, 49, 0.03);
+    background: #fff;
+  }
+}
